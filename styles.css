@@ -1,0 +1,25 @@
+.spinner{
+   animation: spin 1s linear infinite;
+   width: 50px;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.country-card{
+  background: fixed;
+  padding:20px;
+}
+.border-grid{
+  display:flex;
+
+}
+.error{
+  color:red;
+
+}
+.hidden{
+    display:none;
+}
